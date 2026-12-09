@@ -49,6 +49,8 @@ In computational geometry, placing non-overlapping rectangular labels near point
    * `style="bank"`: Places 1-sided or 2-sided sloped callout banks solved via $O(m)$ **Pool-Adjacent-Violators (PAV)** isotonic quadratic programming.
 3. **Zero-Crossing Leader Lines**: Connects cluster points $P$ to perimeter/bank slots $Q$ via **Minimum-Weight Euclidean Bipartite Matching** (`scipy.optimize.linear_sum_assignment(cdist(P, Q))`). By the Euclidean triangle inequality, **leader lines are mathematically guaranteed never to cross**.
 
+📐 For the complete mathematical derivation, equations, and zero-crossing proof, see **[`MATH.md`](MATH.md)**.
+
 ---
 
 ## Installation
@@ -182,6 +184,7 @@ Benchmarked on an **Apple M1 Pro (10-core CPU, 16 GB unified memory, macOS)** us
 ## Repository Structure
 
 * [`callout_labels.py`](callout_labels.py) — Single-file Matplotlib/Seaborn library & CLI tool.
+* [`MATH.md`](MATH.md) — Full mathematical formulation, equations, and zero-crossing proof.
 * [`pyproject.toml`](pyproject.toml) — Package metadata & `callout-labels` CLI entry point.
 * [`examples/demo.py`](examples/demo.py) — Self-contained synthetic demo comparing all three topologies.
 * [`tests/test_callout_labels.py`](tests/test_callout_labels.py) — Automated test suite.
